@@ -1,6 +1,7 @@
 # Classif'Actu
 
 Classification automatique d'articles d'actualité avec le Machine Learning.
+🔗 **Application en ligne :** https://projecttao-wigre7cmkryna3eufzjswj.streamlit.app
 
 Classif'Actu analyse le texte d'un article (en anglais) et prédit sa catégorie parmi les 20 catégories du dataset **20 Newsgroups**, grâce à une représentation **TF-IDF** et un modèle **Logistic Regression**.
 
