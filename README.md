@@ -46,6 +46,7 @@ Le script `src/verify_saved_model.py` recharge le modèle et le vectorizer sauve
 projecttao/
 ├── app.py                  # Application Streamlit
 ├── requirements.txt        # Dépendances
+├── assets/                 # Logo et icône de l'application
 ├── models/                 # Modèle, vectorizer et noms des classes (.pkl)
 ├── notebooks/              # Notebooks (travail original d'exploration et de comparaison)
 └── src/
@@ -85,7 +86,7 @@ Lancer l'application :
 python -m streamlit run app.py
 ```
 
-Puis ouvrir `http://localhost:8501` dans le navigateur, coller le texte d'un article et cliquer sur « Classifier l'article ». L'application affiche la catégorie prédite, sa probabilité estimée et les 5 catégories les plus probables.
+Puis ouvrir `http://localhost:8501` dans le navigateur, coller le texte d'un article et cliquer sur « Classifier l'article ». L'application affiche la catégorie prédite, sa probabilité estimée et les 5 catégories les plus probables. L'interface propose un mode clair et un mode sombre (interrupteur « Mode sombre » en haut à droite) ainsi que de légères animations.
 
 ## Limites
 
